@@ -88,8 +88,6 @@ Kooperacja jest pełnoprawną częścią gry: od kampanii fabularnej dla dwóch 
 - **Lootboxów** – zawsze kupujesz konkretny, widoczny przedmiot.
 - **Ekstremalnego micro i wysokiego APM** – decyzje taktyczne są ważniejsze niż szybkość klikania.
 
-> 💎 Sklep i battle pass będą zawierać wyłącznie elementy kosmetyczne.
-
 #### 🗺️ Gdzie jesteśmy
 
 | Status | Etap | Zakres |
@@ -195,8 +193,6 @@ Co-op is a full part of the game: from a two-player story campaign to 2v2 and 5v
 - **Pay-to-win** – no paid units or gods that give an advantage.
 - **Loot boxes** – you always buy a specific, visible item.
 - **Extreme micro and high APM** – tactical decisions matter more than clicking speed.
-
-> 💎 The shop and the battle pass will contain cosmetic items only.
 
 #### 🗺️ Where we are
 
