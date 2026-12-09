@@ -40,7 +40,7 @@ Sięgamy po mitologię całej Słowiańszczyzny – Wschodu, Zachodu i Południa
 
 | 🎯 Gatunek | 🖥️ Platforma | 💰 Model | 🔞 Klasyfikacja | 🚧 Etap |
 | :---: | :---: | :---: | :---: | :---: |
-| Fantasy RTS | PC (Steam) | Free-to-play bez pay-to-win | Docelowo PEGI 16 | Preprodukcja |
+| Fantasy RTS | PC (Steam) | Gra płatna, bez pay-to-win | Docelowo PEGI 16 | Preprodukcja |
 
 #### 🏛️ Filary gry
 
@@ -88,17 +88,15 @@ Kooperacja jest pełnoprawną częścią gry: od kampanii fabularnej dla dwóch 
 - **Lootboxów** – zawsze kupujesz konkretny, widoczny przedmiot.
 - **Ekstremalnego micro i wysokiego APM** – decyzje taktyczne są ważniejsze niż szybkość klikania.
 
-> 💎 Sklep i battle pass będą zawierać wyłącznie elementy kosmetyczne.
-
 #### 🗺️ Gdzie jesteśmy
 
 | Status | Etap | Zakres |
 | :---: | --- | --- |
 | 🟡 | **Preprodukcja** – *jesteśmy tutaj* | Dokument projektowy gry i concept arty |
 | ⚪ | **Vertical slice** | Pierwsza grywalna wersja: jedna frakcja przeciw SI, zmiana terenu przez kapłanów i bohater z umiejętnościami |
-| ⚪ | **Alfa** | Cztery frakcje, Arena i Szybka gra |
+| ⚪ | **Alfa** | Cztery frakcje, Arena i Szybka gra; start sprzedaży we wczesnym dostępie (Early Access) na Steam |
 | ⚪ | **Beta** | Ranking, starcia 5vs5, kampania i co-op |
-| ⚪ | **Premiera** | |
+| ⚪ | **Premiera** | Pełna wersja 1.0, w tym kampania solo i co-op; później płatne DLC z nową kampanią i frakcją |
 
 ### 🤝 Dołącz do nas
 
@@ -148,7 +146,7 @@ We draw on the mythology of the entire Slavic world – East, West and South –
 
 | 🎯 Genre | 🖥️ Platform | 💰 Model | 🔞 Rating | 🚧 Stage |
 | :---: | :---: | :---: | :---: | :---: |
-| Fantasy RTS | PC (Steam) | Free-to-play, no pay-to-win | Targeting PEGI 16 | Pre-production |
+| Fantasy RTS | PC (Steam) | Premium (paid), no pay-to-win | Targeting PEGI 16 | Pre-production |
 
 #### 🏛️ Design pillars
 
@@ -196,17 +194,15 @@ Co-op is a full part of the game: from a two-player story campaign to 2v2 and 5v
 - **Loot boxes** – you always buy a specific, visible item.
 - **Extreme micro and high APM** – tactical decisions matter more than clicking speed.
 
-> 💎 The shop and the battle pass will contain cosmetic items only.
-
 #### 🗺️ Where we are
 
 | Status | Stage | Scope |
 | :---: | --- | --- |
 | 🟡 | **Pre-production** – *we are here* | Game design document and concept art |
 | ⚪ | **Vertical slice** | The first playable build: one faction against AI, terrain shaping by priests and a hero with abilities |
-| ⚪ | **Alpha** | Four factions, Arena and Quick Play |
+| ⚪ | **Alpha** | Four factions, Arena and Quick Play; sales start in Steam Early Access |
 | ⚪ | **Beta** | Ranked play, 5v5 matches, campaign and co-op |
-| ⚪ | **Launch** | |
+| ⚪ | **Launch** | Full 1.0 release, including the solo and co-op campaign; later paid DLC with a new campaign and faction |
 
 ### 🤝 Join us
 
